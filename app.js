@@ -365,3 +365,10 @@ function closeTimer() {
 checkNewDay();
 renderHome();
 updateSleepUI();
+function resetAllData() {
+    if (confirm('آیا مطمئن هستید؟ تمام سطوح، تمرینات و تاریخچه برای همیشه حذف خواهند شد.')) {
+        localStorage.removeItem(STORAGE_KEY);
+        alert('تمام اطلاعات پاک شد. صفحه در حال بارگذاری مجدد...');
+        location.reload();
+    }
+}
